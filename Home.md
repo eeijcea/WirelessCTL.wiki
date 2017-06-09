@@ -7,6 +7,6 @@ Deliverables:
 * Firmware (binary code) for NodeMCU ready for upload and consume
 * Mobile Application (binary and source code) for controlling NodeMCU and coupled Load.
 
-This project is also special cause is the first one I got an special code contributor: My daughter! :)
+This project is also special cause is the first one I have one special code contributor: My daughter!
 
 That´s it, hope you can enjoy as much as us creating it.
