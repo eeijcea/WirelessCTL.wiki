@@ -2,7 +2,7 @@
 
 This projects aims to deliver a implementation for an On/Off Wireless Controller based on popular low-cost Wi-Fi chip with full TCP/IP stack and MCU: NodeMCU (ESP-8266) from Espressif Systems.
 
-![alt text](screenshots/Off-On_Wireless_Controller_Arch.jpeg "High Level architecture")
+![HL Architecture](https://github.com/eeijcea/WirelessCTL/blob/master/screenshots/Off-On_Wireless_Controller_Arch.jpeg)
 
 ## Deliverables:
 * Example Circuit Diagram and explanation
